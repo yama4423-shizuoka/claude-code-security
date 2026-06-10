@@ -1,0 +1,8 @@
+.vercel
+.DS_Store
+*.pptx
+~$*
+FormMultiPersonality.gs
+make_pptx.py
+presentation-practice/
+claude code2/

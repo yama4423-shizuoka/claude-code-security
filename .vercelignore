@@ -1,0 +1,5 @@
+# サイトに必要なファイル以外はすべてデプロイから除外(ホワイトリスト方式)
+*
+!index.html
+!claude-code-security.html
+!security-ogp.svg
