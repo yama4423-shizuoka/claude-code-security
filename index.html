@@ -419,8 +419,33 @@
     .btn-replay.ch2:hover { transform:translateY(-2px); box-shadow:0 0 36px rgba(16,185,129,.5); }
 
     @media (max-width: 520px) {
+      .wrapper { padding: 16px 14px; gap: 18px; }
+      #screen-start { padding: 20px 0 28px; gap: 22px; }
       .chapter-cards { grid-template-columns: 1fr; }
-      .hud { flex-wrap: wrap; }
+      .chapter-card { padding: 22px 18px; }
+
+      .learn-hud { flex-wrap: wrap; }
+      .step-dots { order: 3; width: 100%; margin-top: 6px; }
+      .lesson-card { padding: 22px 18px; }
+      .lesson-title { font-size: 1.05rem; }
+      .lesson-code { font-size: .72rem; padding: 12px; }
+
+      .hud { flex-wrap: wrap; padding: 12px 14px; gap: 10px; }
+      .q-card { padding: 20px 16px; }
+      .q-text { font-size: 1rem; }
+      .q-threat { font-size: .74rem; padding: 12px; }
+      .choice-btn { padding: 12px 14px; font-size: .86rem; }
+      .feedback { padding: 14px 16px; }
+
+      .combo-toast { font-size: 1rem; padding: 8px 20px; max-width: calc(100vw - 24px); }
+
+      .rank-display { padding: 24px 24px; width: 100%; }
+      .result-stats { width: 100%; gap: 10px; }
+      .stat-box { flex: 1 1 calc(50% - 10px); min-width: 100px; padding: 16px 14px; }
+      .stat-num { font-size: 1.8rem; }
+      .tips-box { padding: 18px 16px; }
+      .result-buttons { width: 100%; flex-direction: column; }
+      .result-buttons button { width: 100%; }
     }
   </style>
 </head>
